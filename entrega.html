@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrega - The Weeknd</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #ff3d00;
+            font-size: 4em;
+        }
+        .delivery-container {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1em;
+            color: #bbb;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff3d00;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #444;
+            border-radius: 5px;
+            background-color: #2a2a2a;
+            color: #ffffff;
+        }
+        input[type="submit"] {
+            background-color: #ff3d00;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 1.2em;
+            color: #ffffff;
+            transition: background-color 0.3s;
+        }
+        input[type="submit"]:hover {
+            background-color: #e65c00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dados para Entrega</h1>
+    </header>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="biografia.html">Biografia</a>
+        <a href="discografia.html">Discografia</a>
+        <a href="premios.html">Prêmios</a>
+        <a href="loja.html">Loja</a>
+        <a href="login.html">Login</a>
+    </nav>
+    <div class="delivery-container">
+        <h3>Informe seu endereço</h3>
+        <form action="#" method="post">
+            <input type="text" placeholder="Nome Completo" required>
+            <input type="text" placeholder="Endereço" required>
+            <input type="text" placeholder="Cidade" required>
+            <input type="text" placeholder="Estado" required>
+            <input type="text" placeholder="CEP" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="tel" placeholder="Telefone" required>
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+    <footer>
+        <p>&copy; 2025 Fan Page e Loja Oficial The Weeknd</p>
+    </footer>
+</body>
+</html>
